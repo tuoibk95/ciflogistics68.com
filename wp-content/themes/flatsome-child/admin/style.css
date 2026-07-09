@@ -1,0 +1,7 @@
+#wp-admin-bar-flatsome_panel, #flatsome-notice,
+#wp-admin-bar-flatsome-activate {
+    display: none!important;
+}
+.update-nag.notice-warning {
+    display: none!important;
+}
